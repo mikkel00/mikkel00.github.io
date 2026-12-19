@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hei, jeg er Mikkel.</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #fafbfc;
+      color: #17181b;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    h1 {
+      margin: 0;
+      padding: 0.65em 0.15em;
+      text-align: center;
+      font-size: clamp(2rem, 8.8vw, 10rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.065em;
+    }
+
+    .navn {
+      display: inline-block;
+      position: relative;
+      color: #234ee7;
+      font: italic 1.12em/1 Georgia, "Times New Roman", serif;
+      letter-spacing: -0.065em;
+    }
+
+    .strek {
+      position: absolute;
+      width: 98%;
+      top: 96%;
+      left: -1%;
+      fill: currentColor;
+    }
+
+    @media (max-width: 42rem) {
+      h1 { font-size: 16vw; }
+      .navn { display: table; margin: 0.03em auto 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hei, jeg er <span class="navn">Mikkel.<svg class="strek" viewBox="0 0 300 21" aria-hidden="true">
+      <path d="M3 16 C70 1 197 -6 293 10 Q301 12 297 14 C194 4 86 8 5 21 Q-2 21 3 16Z"/>
+    </svg></span></h1>
+  </main>
+</body>
+</html>
